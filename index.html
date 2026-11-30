@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Ashit Gajbhiye, Computer Engineering student at Zeal College of Engineering & Research, Pune.">
+  <title>Ashit Gajbhiye | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar / top bar -->
+  <header class="side">
+    <div class="id">
+      <!-- Replace photo.jpg with your own photo (square image works best) -->
+      <img class="photo" src="photo.jpg" alt="Photo of Ashit Gajbhiye" width="120" height="120"
+           onerror="this.style.display='none'">
+      <h1>Ashit Gajbhiye</h1>
+      <p class="role">S.Y. B.Tech Computer Engineering</p>
+      <p class="place">Pune, Maharashtra</p>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects &amp; internships</a>
+      <a href="#achievements">Certifications &amp; achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- i. About Me -->
+    <section id="about">
+      <h2>About me</h2>
+      <p class="lead">I build small, useful things with code and I am learning to build bigger ones.</p>
+      <p>I am a second-year Computer Engineering student at Zeal College of Engineering &amp; Research, Pune.
+         I enjoy web development and problem solving, and I am looking for an internship where I can work
+         on real projects and learn from experienced engineers.</p>
+      <p>Outside class I take part in coding events and try out new tools on weekend projects.</p>
+      <a class="btn" href="resume.pdf" download>Download resume</a>
+    </section>
+
+    <!-- ii. Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li>
+          <h3>B.Tech, Computer Engineering</h3>
+          <p>Zeal College of Engineering &amp; Research, Pune (Savitribai Phule Pune University)</p>
+          <p class="meta">2024 – 2028 &nbsp;|&nbsp; CGPA: [7.4]</p>
+        </li>
+        <li>
+          <h3>HSC (Science)</h3>
+          <p>[St. Paul ], [Nagpur]</p>
+          <p class="meta">[2025] &nbsp;|&nbsp; [62.44]%</p>
+        </li>
+        <li>
+          <h3>SSC</h3>
+          <p>[Kendriya Vidyalaya], [Nagpur]</p>
+          <p class="meta">[2022] &nbsp;|&nbsp; [78]%</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- iii. Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Programming</h3>
+          <ul class="chips"><li>C</li><li>Python</li><li>Java</li></ul>
+        </div>
+        <div>
+          <h3>Web development</h3>
+          <ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li></ul>
+        </div>
+        <div>
+          <h3>Soft skills</h3>
+          <ul class="chips"><li>Communication</li><li>Teamwork</li><li>Time management</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- iv. Projects / Internships -->
+    <section id="projects">
+      <h2>Projects &amp; internships</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>15 Days in House-Internship.</h3>
+          <p>In Inhouse internship I learned how Xampp works, SQL,HTML,CSS.</p>
+          <P>I also built mini project named:Smart Price</P>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p class="links"><a href="#">View code</a> <a href="#">Live demo</a></p>
+        </article>
+       
+        
+      </div>
+    </section>
+
+    
+
+    <!-- vi. Contact Information -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The quickest way to reach me is by email.</p>
+      <dl class="contact">
+        <dt>Email</dt>    <dd><a href="mailto:ashitgaj123@gmail.com">ashitgaj123@gmail.com</a></dd>
+        <dt>Phone</dt>    <dd><a href="tel:+919075730393">+91 90757 30393</a></dd>
+        <dt>LinkedIn</dt> <dd><a href="https://www.linkedin.com/in/ashit-gajbhiye-6789a8406/" target="_blank" rel="noopener">linkedin.com/in/ashit-gajbhiye-6789a8406</a></dd>
+        <dt>GitHub</dt>   <dd><a href="https://github.com/ashitak11" target="_blank" rel="noopener">github.com/ashitak11</a></dd>
+        <dt>Location</dt> <dd>Pune, Maharashtra, India</dd>
+      </dl>
+
+      <form class="msg" action="mailto:ashitgaj123@gmail.com" method="post" enctype="text/plain">
+        <label for="n">Your name</label>
+        <input id="n" name="name" type="text" required>
+        <label for="e">Your email</label>
+        <input id="e" name="email" type="email" required>
+        <label for="m">Message</label>
+        <textarea id="m" name="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Ashit Gajbhiye. Built with HTML and CSS.</p>
+    </footer>
+  </main>
+
+</body>
+</html>
